@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-30 04:22 UTC",
+  "checked_at": "2026-11-30 15:55 UTC",
   "total": 73,
-  "working": 70,
-  "dead": 3,
+  "working": 68,
+  "dead": 5,
   "dead_channels": [
     {
       "name": "BRK News (720p)",
@@ -12,6 +12,16 @@
     {
       "name": "Hindu Dharmam (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/Hindudharmam/index.m3u8",
+      "reason": "HTTPError"
+    },
+    {
+      "name": "SITI 24x7 (1080p)",
+      "url": "https://www.schannels.in/SITI24X7_1/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Sony Yay! (1080p)",
+      "url": "https://r2.amml.in/sony-yay/live.m3u8",
       "reason": "HTTPError"
     },
     {

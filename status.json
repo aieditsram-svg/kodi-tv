@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-02 03:14 UTC",
+  "checked_at": "2026-12-03 02:48 UTC",
   "total": 69,
-  "working": 65,
-  "dead": 4,
+  "working": 67,
+  "dead": 2,
   "dead_channels": [
     {
       "name": "BRK News (576p)",
@@ -10,19 +10,9 @@
       "reason": "HTTPError"
     },
     {
-      "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Religious\",CVR OM Spiritual (576p)",
-      "url": "https://fta.ektv.in/live/705/master.m3u8",
-      "reason": "HTTPError"
-    },
-    {
       "name": "Nickelodeon (India)",
       "url": "http://103.148.210.190:8000/play/a0zu",
       "reason": "URLError"
-    },
-    {
-      "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Religious\",Nireekshana TV (576p)",
-      "url": "https://fta.ektv.in/live/706/master.m3u8",
-      "reason": "HTTPError"
     }
   ]
 }

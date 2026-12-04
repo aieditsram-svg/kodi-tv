@@ -1,9 +1,14 @@
 {
-  "checked_at": "2026-12-04 13:50 UTC",
+  "checked_at": "2026-12-04 21:45 UTC",
   "total": 69,
-  "working": 67,
-  "dead": 2,
+  "working": 66,
+  "dead": 3,
   "dead_channels": [
+    {
+      "name": "Anjali TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
+      "reason": "HTTPError"
+    },
     {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",

@@ -1,17 +1,12 @@
 {
-  "checked_at": "2026-12-06 01:58 UTC",
+  "checked_at": "2026-12-06 09:57 UTC",
   "total": 69,
-  "working": 66,
-  "dead": 3,
+  "working": 67,
+  "dead": 2,
   "dead_channels": [
     {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
-      "reason": "HTTPError"
-    },
-    {
-      "name": "Chhaya Chitram Telugu (360p)",
-      "url": "https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8",
       "reason": "HTTPError"
     },
     {

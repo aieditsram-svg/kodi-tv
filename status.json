@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-07 00:30 UTC",
+  "checked_at": "2026-12-07 09:15 UTC",
   "total": 69,
-  "working": 67,
-  "dead": 2,
+  "working": 65,
+  "dead": 4,
   "dead_channels": [
     {
       "name": "BRK News (576p)",
@@ -10,8 +10,18 @@
       "reason": "HTTPError"
     },
     {
+      "name": "Mojo TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Nickelodeon (India)",
       "url": "http://103.148.210.190:8000/play/a0zu",
+      "reason": "URLError"
+    },
+    {
+      "name": "Vissa TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8",
       "reason": "URLError"
     }
   ]

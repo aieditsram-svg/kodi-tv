@@ -1,13 +1,23 @@
 {
-  "checked_at": "2026-12-18 07:31 UTC",
+  "checked_at": "2026-12-18 14:31 UTC",
   "total": 67,
-  "working": 63,
-  "dead": 4,
+  "working": 53,
+  "dead": 14,
   "dead_channels": [
     {
       "name": "6 TV Telugu (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-      "reason": "HTTPError"
+      "reason": "URLError"
+    },
+    {
+      "name": "10 TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/10TV/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Anjali TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "BRK News (576p)",
@@ -15,9 +25,49 @@
       "reason": "HTTPError"
     },
     {
+      "name": "CVR Health (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "CVR News (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Mahaa Bhakti (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Mahaa Max (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Mahaa News (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Mojo TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8",
       "reason": "HTTPError"
+    },
+    {
+      "name": "NTV Telugu (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "PMC Telugu (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/PMC/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Prime9 News (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Vissa TV (576p)",

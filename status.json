@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23 20:20 UTC",
+  "checked_at": "2026-12-24 00:34 UTC",
   "total": 69,
   "working": 64,
   "dead": 5,
@@ -15,8 +15,8 @@
       "reason": "HTTPError"
     },
     {
-      "name": "Hindu Dharmam (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8",
+      "name": "Chhaya Chitram Telugu (360p)",
+      "url": "https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8",
       "reason": "HTTPError"
     },
     {

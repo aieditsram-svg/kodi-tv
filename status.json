@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-26 10:44 UTC",
+  "checked_at": "2026-12-26 16:43 UTC",
   "total": 69,
-  "working": 64,
-  "dead": 5,
+  "working": 65,
+  "dead": 4,
   "dead_channels": [
     {
       "name": "9 Plus News (1080p)",
@@ -22,11 +22,6 @@
     {
       "name": "Vissa TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8",
-      "reason": "HTTPError"
-    },
-    {
-      "name": "Zee Telugu HD (576p)",
-      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8",
       "reason": "HTTPError"
     }
   ]

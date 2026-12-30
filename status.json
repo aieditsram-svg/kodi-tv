@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-30 07:29 UTC",
+  "checked_at": "2026-12-30 15:28 UTC",
   "total": 70,
-  "working": 66,
-  "dead": 4,
+  "working": 64,
+  "dead": 6,
   "dead_channels": [
     {
       "name": "9 Plus News (1080p)",
@@ -15,8 +15,18 @@
       "reason": "HTTPError"
     },
     {
+      "name": "Metro TV (India) (1080p)",
+      "url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
+      "reason": "HTTPError"
+    },
+    {
       "name": "Mojo TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8",
+      "reason": "HTTPError"
+    },
+    {
+      "name": "Tolly TV (1080p)",
+      "url": "https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8",
       "reason": "HTTPError"
     },
     {

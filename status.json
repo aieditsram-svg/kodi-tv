@@ -1,18 +1,28 @@
 {
-  "checked_at": "2026-12-31 02:03 UTC",
+  "checked_at": "2026-12-31 09:40 UTC",
   "total": 70,
-  "working": 62,
-  "dead": 8,
+  "working": 54,
+  "dead": 16,
   "dead_channels": [
+    {
+      "name": "6 TV Telugu (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
+      "reason": "URLError"
+    },
     {
       "name": "9 Plus News (1080p)",
       "url": "https://stream.ottlive.co.in/9plusnews/index.m3u8",
       "reason": "HTTPError"
     },
     {
+      "name": "10 TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/10TV/index.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Anjali TV (720p)",
       "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
-      "reason": "HTTPError"
+      "reason": "URLError"
     },
     {
       "name": "BRK News (576p)",
@@ -20,13 +30,33 @@
       "reason": "HTTPError"
     },
     {
-      "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Religious\",CVR OM Spiritual (576p)",
-      "url": "https://fta.ektv.in/live/705/master.m3u8",
-      "reason": "HTTPError"
+      "name": "CVR Health (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8",
+      "reason": "URLError"
     },
     {
-      "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"General\",DD Yadagiri (576p)",
-      "url": "https://fta.ektv.in/live/678/master.m3u8",
+      "name": "CVR News (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Mahaa Bhakti (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Mahaa Max (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Mahaa News (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Metro TV (India) (1080p)",
+      "url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
       "reason": "HTTPError"
     },
     {
@@ -35,9 +65,19 @@
       "reason": "HTTPError"
     },
     {
-      "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Religious\",Nireekshana TV (576p)",
-      "url": "https://fta.ektv.in/live/706/master.m3u8",
-      "reason": "HTTPError"
+      "name": "NTV Telugu (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "PMC Telugu (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/PMC/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Prime9 News (1080p)",
+      "url": "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Vissa TV (576p)",

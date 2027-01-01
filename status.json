@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-31 22:58 UTC",
+  "checked_at": "2027-01-01 03:31 UTC",
   "total": 70,
-  "working": 64,
-  "dead": 6,
+  "working": 65,
+  "dead": 5,
   "dead_channels": [
     {
       "name": "9 Plus News (1080p)",
@@ -23,11 +23,6 @@
       "name": "Mojo TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8",
       "reason": "HTTPError"
-    },
-    {
-      "name": "SVBC (1080p)",
-      "url": "https://player.mslivestream.net/telugu/5d076e5c3d34cb8bb08e54a4bb7e223e.sdp/playlist.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Vissa TV (576p)",
